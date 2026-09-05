@@ -2,8 +2,7 @@
 
 Projeto em Java Spring Boot para gerenciar salas de reunião e reservas com autenticação JWT, H2 em memória, Swagger, cache e testes.
 
-Nome: <SEU_NOME_AQUI>
-RM: <SEU_RM_AQUI>
+Autor: Lorran Sarmento
 
 ## Tecnologias
 - Java 17+
